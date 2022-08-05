@@ -2,7 +2,7 @@
 
 | name | details | 
 |--|--|
-| **Oficial installation docs** |  |
+| **Oficial installation docs** |  https://docs.avax.network/nodes/build/run-avalanche-node-manually/ |
 | **Servers** | url: [emin.tradingstrategy.com](http://emin.tradingstrategy.com/) <br> ip: 168.119.211.163 |
 | **Installation Paths** | ~/.avalanchego |
 | **Config Files** | ~/.avalanchego/configs/node.json  |
@@ -10,7 +10,7 @@
 | **Stop Service** | sudo systemctl stop avalanchego  |
 | **Check Logs** | sudo journalctl -u avalanchego -f  |
 | **How to Upgrade** | sudo apt update |
-| **Github config check** |  |
+| **Github config check** | https://github.com/tradingstrategy-ai/ethereum-blockchain-docker-compose/tree/master/avalanche  |
 | **Other stuff** |  |
 
 ## Installation notes 
