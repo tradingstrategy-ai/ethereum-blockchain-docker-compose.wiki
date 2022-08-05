@@ -9,15 +9,7 @@
 | **Start Service** | sudo systemctl start avalanchego |
 | **Stop Service** | sudo systemctl stop avalanchego  |
 | **Check Logs** | sudo journalctl -u avalanchego -f  |
-| ** RPC check **| ```shell
-curl -X POST --data '{
-    "jsonrpc":"2.0",
-    "id"     :1,
-    "method" :"info.isBootstrapped",
-    "params": {
-        "chain":"X"
-    }
-}' -H 'content-type:application/json;' 127.0.0.1:9650/ext/info``` |
+| **RPC check**| ```shell curl -X POST --data '{ "jsonrpc":"2.0", "id"     :1, "method" :"info.isBootstrapped", "params": { "chain":"X" }}' -H 'content-type:application/json;' 127.0.0.1:9650/ext/info``` |
 | **How to Upgrade** | sudo apt update |
 | **Github config check** | https://github.com/tradingstrategy-ai/ethereum-blockchain-docker-compose/tree/master/avalanche  |
 | **Other stuff** |  |
