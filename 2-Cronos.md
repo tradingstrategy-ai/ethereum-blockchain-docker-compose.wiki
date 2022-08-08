@@ -1,6 +1,6 @@
 | name | details | 
 |--|--|
-| **Oficial installation docs** |  https://docs.avax.network/nodes/build/run-avalanche-node-manually/ |
+| **Oficial installation docs** |  https://cronos.org/docs/getting-started/cronos-mainnet.html |
 | **Servers** | url: [emin.tradingstrategy.com](http://kris.tradingstrategy.com/) <br> ip: 92 |
 | **Installation Paths** | ~/.cronos |
 | **Config Files** | ~/.cronos/config  |
